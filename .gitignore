@@ -25,3 +25,25 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+# Local credentials and signing files
+offline-mfi/
+FuPlay-Identity.plist
+Signing.local.xcconfig
+Identity/
+*.pk8
+*.p7b
+*.x963
+*.cer
+*.p12
+*.pem
+*.mobileprovision
+
+# Xcode and macOS
+DerivedData/
+build/
+*.app/
+*.ipa
+*.xcarchive/
+xcuserdata/
+.DS_Store
